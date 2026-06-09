@@ -117,3 +117,70 @@ button{
     font-size: 18px;
 
 }
+
+.quote-box{
+    display: flex;
+    flex-direction: column;
+    background-color:#E5E7EB;
+    padding: 50px 150px 50px 150px;
+}
+
+.quote{
+    display: flex;
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    
+}
+
+.author{
+    display: flex;
+    align-self: flex-end;
+    padding-right: 100px;
+    font-weight: 900;
+}
+
+.call-to-action{
+    display: flex;
+    margin: 50px 150px 50px 150px;
+    background-color: #3882F6;
+    border-radius: 12px;
+}
+
+.call-to-action .description{
+    display: flex;
+    color: white;
+    flex: 1 1 0;
+}
+
+.description .title{
+    display: flex;
+    font-weight: 700;
+    margin-bottom: 0px;
+    margin-top: 16px;
+}
+
+.description .context{
+    display: flex;
+    padding: 0 50px 0 50px;
+    font-size: 16px;
+}
+
+.call-to-action button{
+margin-left: auto;
+margin-right: 50px;
+width: 100px;
+height: 50px;
+align-self: center;
+text-align: center;
+border-color: white;
+}
+
+footer{
+    display: flex;
+    background-color: #1F2937;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
