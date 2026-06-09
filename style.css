@@ -76,3 +76,44 @@ button{
     align-items: center;
     margin: 25px;
 }
+
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.information-boxes{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-bottom: 100px;
+}
+
+.content-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+}
+
+.box{
+    border: 5px solid #3882F6;
+    border-radius: 12px;
+    width: 150px;
+    height: 150px;
+}
+
+.description{
+    display:flex;
+    width: 150px;
+    flex-wrap: wrap;
+    text-align: center;
+    font-size: 18px;
+
+}
